@@ -1,0 +1,1 @@
+instruction on how to config Sublime Text and appropriate plugins

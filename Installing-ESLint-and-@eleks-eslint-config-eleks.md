@@ -1,0 +1,1 @@
+Installing ```ESLint``` and ```@eleks/eslint-config-eleks```

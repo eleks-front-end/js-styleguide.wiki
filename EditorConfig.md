@@ -1,0 +1,1 @@
+some remark on EditorConfig
